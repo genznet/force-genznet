@@ -1,0 +1,6 @@
+config/
+rclone.conf
+*.json
+*.conf
+*.zip
+openvpn/
